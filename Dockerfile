@@ -1,4 +1,4 @@
-FROM registry.access.redhat.com/ubi10/python-314-minimal:10.3-1797827322@sha256:759e739e05d7823c4e40c1ffa29325056326444fefa2bd7c63152e4c12d5da93 AS base
+FROM registry.access.redhat.com/ubi10/python-314-minimal:10.3-1797982954@sha256:b9ed70435c4f996d26b317986c768f2a12c535f4f9f4f5cf8bb533f6c331ca8e AS base
 COPY --from=ghcr.io/astral-sh/uv:0.14.0@sha256:63f073253f2826c7776cfd6072c08003422c4ada0ed87c7edc734ad2358f2c7f /uv /bin/uv
 
 COPY LICENSE /licenses/
